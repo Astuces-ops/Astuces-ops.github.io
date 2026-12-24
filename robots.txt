@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://astuces-ops.github.io/sitemap.xml
