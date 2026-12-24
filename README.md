@@ -15,4 +15,4 @@ Site statique bilingue (français et anglais), sans dépendance ni étape de com
 
 Pour voir le site en local : `python -m http.server 8000`, puis ouvrir http://localhost:8000.
 
-Polices : Bricolage Grotesque et Instrument Sans, sous licence SIL Open Font License.
+Police : Instrument Sans, sous licence SIL Open Font License.
