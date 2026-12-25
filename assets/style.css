@@ -76,6 +76,9 @@ h2{font-size:clamp(1.8rem,3.2vw,2.35rem);letter-spacing:-.022em}
 .card h3{font-size:1.25rem;letter-spacing:-.01em;margin-top:.5rem}
 .site{font-weight:600;margin-top:.8rem;align-self:flex-start}
 
+.wide{flex-direction:row;margin-top:1.5rem}
+.wide .art{flex:0 0 46%;display:flex;align-items:center;border-bottom:0;border-right:1px solid var(--line)}
+
 /* Expérience */
 .time>li{display:grid;grid-template-columns:15rem minmax(0,1fr);gap:0 3.5rem;position:relative;padding-bottom:2.5rem}
 .time>li:last-child{padding-bottom:0}
@@ -138,6 +141,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:.5rem 1rem;flex-wrap
  .research{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:44rem){
+ .wide{flex-direction:column}
+ .wide .art{flex:none;border-right:0;border-bottom:1px solid var(--line)}
  section{padding:3.5rem 0}
  section.hero{padding-top:2rem}
  #projets{padding-top:6rem}
